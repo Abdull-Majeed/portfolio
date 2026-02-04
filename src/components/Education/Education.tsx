@@ -2,7 +2,6 @@ import { FaCode } from "react-icons/fa";
 import { MdSchool } from "react-icons/md";
 import { Link } from "react-router-dom";
 import CODING_PROFILES from "../../data/codingProfiles";
-import DESIGN_PROFILES from "../../data/designProfiles";
 import Tooltip from "../UI/Tooltip";
 import { COLLEGE, SCHOOL } from "../../data/about";
 

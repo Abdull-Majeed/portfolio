@@ -1,7 +1,4 @@
-import c_icon from "./language/c.svg";
-import cpp_icon from "./language/cpp.svg";
 import javascript_icon from "./language/javascript.svg";
-import typescript_icon from "./language/typescript.svg";
 import java from "./language/java.png";
 
 import css_icon from "./frontend/css.png";

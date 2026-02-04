@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { Parallax, ParallaxProvider } from "react-scroll-parallax";
 import { twMerge } from "tailwind-merge";
 import Wrapper from "../Wrapper/wrapper";
 
