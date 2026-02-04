@@ -82,15 +82,15 @@ function Navbar() {
         <Wrapper>
           <section className="flex items-center justify-between w-full">
             <Link
-              aria-label="Umair Saad Portfolio"
+              aria-label="Abdul Majeed Portfolio"
               to="/"
-              className="flex gap-2 py-5 px-2 md:px-4 md:py-6 hover:text-[color:var(--primary-text-color)] duration-300 "
+              className="flex flex-wrap gap-2 py-5 px-2 md:px-4 md:py-6 hover:text-[color:var(--primary-text-color)] duration-300 "
             >
-              <h1 className="font-[650] tracking-wider text-xl lg:text-2xl">
-                <span className="text-[color:var(--primary-text-color)] text-xl lg:text-2xl">
-                  &lt;US/&gt;
+              <h1 className="font-[650] tracking-wider text-lg md:text-xl lg:text-2xl">
+                <span className="text-[color:var(--primary-text-color)] text-lg md:text-xl lg:text-2xl">
+                  &lt;AM/&gt;
                 </span>
-                &nbsp; UMAIR SAAD
+                &nbsp;ABDUL MAJEED
               </h1>
             </Link>
             {/* For Screens greater than 640px */}

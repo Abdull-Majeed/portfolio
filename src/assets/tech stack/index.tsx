@@ -22,6 +22,7 @@ import mongodb_icon from "./database/mongodb.png";
 import mysql_icon from "./database/mysql.png";
 
 import git_icon from "./tools/git.png";
+import python_icon from "./tools/python-logo.png";
 import github_icon from "./tools/github.png";
 import netlify_icon from "./tools/netlify.png";
 import render_icon from "./tools/render.png";
@@ -32,10 +33,8 @@ import figma from "./tools/figma.png";
 import spline from "./tools/spline.png";
 
 export default {
-  c_icon,
-  cpp_icon,
   javascript_icon,
-  typescript_icon,
+  python_icon,
   css_icon,
   html_icon,
   react_icon,

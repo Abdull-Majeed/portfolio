@@ -29,8 +29,8 @@ function Achievements() {
             className="flex flex-col items-center justify-center px-8 header"
             data-aos="fade-in"
           >
-            <h1 className="text-[color:var(--color-primary)] text-3xl font-bold mb-2 text-center tracking-wide">
-              ACHIEVEMENTS
+            <h1 className="text-[color:var(--color-primary)] text-2xl sm:text-3xl font-bold mb-2 text-center tracking-wide">
+              CERTIFICATES
             </h1>
             <div className="h-[0.30rem] w-10 bg-[color:var(--color-primary)] rounded-full"></div>
           </div>
@@ -61,34 +61,20 @@ function Achievements() {
                   >
                     <h3
                       className={twMerge(
-                        "absolute -top-11 bg-[color:var(--color-primary)] text-white font-semibold px-4 py-1 rounded-full ",
+                        "absolute -top-11 bg-[color:var(--color-primary)] text-white font-semibold px-4 py-1 rounded-full text-sm sm:text-base",
                         index & 1 ? "lgm:left-0" : "lgm:right-0 "
                       )}
                     >
                       {achieve.date}
                     </h3>
                     <div className="mb-2">
-                      <h2
-                        style={{
-                          color: "var(--primary-text-color)",
-                          fontWeight: 600,
-                          fontSize: "1.5rem",
-                          letterSpacing: "0.05rem",
-                        }}
-                      >
+                      <h2 className="text-[color:var(--primary-text-color)] font-semibold text-xl sm:text-2xl tracking-wider">
                         {achieve.title}
                       </h2>
-                      <h4
-                        style={{
-                          color: "var(--primary-text-color)",
-                          fontWeight: 500,
-                          fontSize: "0.9rem",
-                          letterSpacing: "0.02rem",
-                        }}
-                      >
+                      <h4 className="text-[color:var(--primary-text-color)] font-medium text-sm sm:text-base tracking-wide">
                         {achieve.subTitle}
                       </h4>
-                      <p className="text-[color:var(--secondary-text-color)] whitespace-pre-wrap ">
+                      <p className="text-[color:var(--secondary-text-color)] whitespace-pre-wrap text-sm sm:text-base">
                         {achieve.description}
                       </p>
                       <button

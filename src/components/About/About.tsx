@@ -16,7 +16,7 @@ function About() {
   return (
     <section data-section id="about" className="pt-24">
       <div className="flex flex-col items-center justify-center px-8 header" data-aos="fade-in">
-        <h1 className="text-[color:var(--color-primary)] text-3xl font-bold mb-2 text-center tracking-wide">
+        <h1 className="text-[color:var(--color-primary)] text-2xl sm:text-3xl font-bold mb-2 text-center tracking-wide">
           ABOUT ME
         </h1>
         <div className="h-[0.30rem] w-10 bg-[color:var(--color-primary)] rounded-full"></div>
@@ -48,11 +48,11 @@ function About() {
               </motion.div>
             </div>
             <div
-              className="flex flex-col items-center justify-center gap-4 tracking-wide text-white text-md sm:w-[60%] "
+              className="flex flex-col items-center justify-center gap-4 tracking-wide text-white text-md sm:w-[80%] md:w-[60%]"
               data-aos="zoom-in-up"
               data-aos-duration="500"
             >
-              <p className="text-[1.18rem] text-center">
+              <p className="text-lg text-center md:text-xl">
                 {ABOUT_ME.description}
               </p>
             </div>

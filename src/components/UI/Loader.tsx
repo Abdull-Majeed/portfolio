@@ -43,9 +43,9 @@ const Loader = () => {
             data-aos-duration="400"
           >
             <span className="text-2xl text-[color:var(--primary-text-color)]">
-              &lt;US/&gt;
+              &lt;AM/&gt;
             </span>
-            &nbsp; UMAIR SAAD
+            &nbsp; ABDUL MAJEED
           </h1>
         </div>
         <div className="flex flex-col items-center justify-center">

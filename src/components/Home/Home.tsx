@@ -38,32 +38,32 @@ function Home() {
             <p className="text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;html&gt;
             </p>
-            <p className="px-3 mt-1 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-1 text-sm duration-1000 sm:px-3 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;body&gt;
             </p>
-            <p className="px-6 mt-4 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-2 mt-4 text-sm duration-1000 sm:px-6 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;h1&gt;
             </p>
-            <div className="flex flex-col mt-2 px-9">
-              <h1 className="text-4xl font-semibold tracking-wider duration-1000 sm:text-5xl hover:translate-x-8 hover:duration-300 hover:scale-110 drop-shadow-lg shadow-black text-[color:var(--tertiary-text-color)]">
+            <div className="flex flex-col mt-2 px-3 sm:px-9">
+              <h1 className="text-3xl font-semibold tracking-wider duration-1000 sm:text-4xl lg:text-5xl hover:translate-x-2 sm:hover:translate-x-8 hover:duration-300 hover:scale-110 drop-shadow-lg shadow-black text-[color:var(--tertiary-text-color)]">
                 Hello
                 <br />
               </h1>
-              <h1 className="mt-2 text-4xl font-semibold tracking-wider duration-1000 sm:text-5xl hover:translate-x-8 hover:duration-300 hover:scale-110 drop-shadow-lg shadow-black text-[color:var(--tertiary-text-color)] ">
+              <h1 className="mt-2 text-3xl font-semibold tracking-wider duration-1000 sm:text-4xl lg:text-5xl hover:translate-x-2 sm:hover:translate-x-8 hover:duration-300 hover:scale-110 drop-shadow-lg shadow-black text-[color:var(--tertiary-text-color)] ">
                 I'm{" "}
-                <span className="text-[color:var(--primary-text-color)] text-4xl  sm:text-5xl font-semibold ">
+                <span className="text-[color:var(--primary-text-color)] text-3xl sm:text-4xl lg:text-5xl font-semibold ">
                   {ABOUT_ME.name}
                 </span>
                 ,
               </h1>
             </div>
-            <p className="px-6 mt-2 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-2 mt-2 text-sm duration-1000 sm:px-6 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;/h1&gt;
             </p>
-            <p className="px-6 mt-2 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-2 mt-2 text-sm duration-1000 sm:px-6 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;/h3&gt;
             </p>
-            <div className="flex pt-2 text-3xl font-semibold tracking-wider duration-1000 lg:max-w-lg pl-9 hover:translate-x-8 hover:duration-300 hover:scale-105 text-[color:var(--tertiary-text-color)]">
+            <div className="flex pt-2 text-2xl sm:text-3xl font-semibold tracking-wider duration-1000 lg:max-w-lg pl-3 sm:pl-9 hover:translate-x-2 sm:hover:translate-x-8 hover:duration-300 hover:scale-105 text-[color:var(--tertiary-text-color)]">
               I'm&nbsp;
               <TypewriterComponent
                 options={{
@@ -72,27 +72,27 @@ function Home() {
                   delay: 100,
                   loop: true,
                   cursorClassName:
-                    " text-3xl text-[color:var(--primary-text-color)] ",
+                    " text-2xl sm:text-3xl text-[color:var(--primary-text-color)] ",
                   wrapperClassName:
-                    "text-[color:var(--primary-text-color)] text-3xl sm:text-3xl font-semibold drop-shadow-lg shadow-black",
+                    "text-[color:var(--primary-text-color)] text-2xl sm:text-3xl font-semibold drop-shadow-lg shadow-black",
                 }}
               />
             </div>
-            <p className="px-6 mt-1.5 text-sm  duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-2 mt-1.5 text-sm duration-1000 sm:px-6 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;/h3&gt;
             </p>
-            <p className="px-3 mt-2 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-1 mt-2 text-sm duration-1000 sm:px-3 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;button&gt;
             </p>
             <Link
               aria-label="Resume"
               to={ABOUT_ME.resumeLink}
               target="_blank"
-              className=" border-[--primary-text-color] border-2 px-6 py-2 font-semibold mx-9 mt-2 text-[color:var(--primary-text-color)] hover:bg-[color:var(--primary-text-color)] hover:text-white duration-1000 hover:translate-x-8 hover:duration-300 hover:scale-110 drop-shadow-lg shadow-black"
+              className=" border-[--primary-text-color] border-2 px-6 py-2 font-semibold mx-3 sm:mx-9 mt-2 text-[color:var(--primary-text-color)] hover:bg-[color:var(--primary-text-color)] hover:text-white duration-1000 hover:translate-x-2 sm:hover:translate-x-8 hover:duration-300 hover:scale-110 drop-shadow-lg shadow-black"
             >
               SEE MY RESUME
             </Link>
-            <div className="flex gap-4 mt-2 mx-9">
+            <div className="flex gap-4 mt-2 mx-3 sm:mx-9">
               {CONTACTS.map((contact) => {
                 return (
                   <Link
@@ -118,10 +118,10 @@ function Home() {
                 );
               })}
             </div>
-            <p className="px-3 mt-2 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-1 mt-2 text-sm duration-1000 sm:px-3 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;/button&gt;
             </p>
-            <p className="px-3 mt-4 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">
+            <p className="px-1 mt-4 text-sm duration-1000 sm:px-3 hover:translate-x-5 hover:duration-300 hover:scale-110">
               &lt;/body&gt;
             </p>
             <p className="mt-1 text-sm duration-1000 hover:translate-x-5 hover:duration-300 hover:scale-110">

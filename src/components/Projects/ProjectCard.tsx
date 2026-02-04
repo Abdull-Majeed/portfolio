@@ -29,14 +29,14 @@ const ProjectCard: React.FC<IPROPS> = ({ index, project }) => {
           index & 1 ? "md:items-end" : "md:items-start"
         )}
       >
-        <h2 className="text-2xl font-[550] whitespace-nowrap flex items-center justify-center text-[color:var(--tertiary-text-color)]">
-  <img
-    src={project.icon}
-    className="w-24 h-auto mr-[22px]" // Adjust width and add margin-right (mr-4)
-    alt={project.name}
-  />
-  {project.name}
-</h2>
+        <h2 className="text-xl sm:text-2xl font-[550] flex items-center justify-center text-[color:var(--tertiary-text-color)] text-center">
+          <img
+            src={project.icon}
+            className="w-16 h-auto mr-2 sm:w-20 sm:mr-4" // Adjust width and add margin-right (mr-4)
+            alt={project.name}
+          />
+          {project.name}
+        </h2>
 
         <div
           className={twMerge(
@@ -62,7 +62,7 @@ const ProjectCard: React.FC<IPROPS> = ({ index, project }) => {
             })}
           </div>
         </div>
-        <ul className="flex items-center gap-4 mt-6 text-[color:var(--secondary-text-color)] justify-center md:mt-5">
+        <ul className="flex flex-wrap items-center gap-4 mt-6 text-[color:var(--secondary-text-color)] justify-center md:mt-5">
           {project.techStack.map((tech) => {
             return (
               <li
@@ -95,8 +95,8 @@ const ProjectCard: React.FC<IPROPS> = ({ index, project }) => {
         className={twMerge(
           "relative basis-1/2 aspect-video shadow-md rounded-sm  -z-10 group-hover:-translate-y-4 group-hover:duration-1000 md:group-hover:-translate-y-0 duration-1000",
           index & 1
-            ? " md:-mr-28 md:group-hover:-translate-x-10"
-            : "md:-ml-28 md:group-hover:translate-x-10"
+            ? " md:-mr-12 lg:-mr-28 md:group-hover:-translate-x-10"
+            : "md:-ml-12 lg:-ml-28 md:group-hover:translate-x-10"
         )}
       >
         <img

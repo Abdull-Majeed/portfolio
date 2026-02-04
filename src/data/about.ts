@@ -4,25 +4,25 @@ import codeImg from "../assets/coding.webp";
 import my_image from "../assets/myimg.png";
 
 export const ABOUT_ME = {
-  name: "UMAIR SAAD",
-  skills: ["full-stack web developer.", "DSA enthusiast.", "a student."],
-  description: `I am Umair Saad from Pakistan, currently studying Computer Science at Sukkur IBA University, Mirpurkhas Campus. I specialize as a MERN developer and React Native developer, with a strong foundation in Data Structures and Algorithms (DSA).`,
+  name: "Abdul Majeed",
+  skills: ["AI Agents Developer", "React Native Developer.", "DSA enthusiast.", "a student."],
+  description: `I am Abdul Majeed from Pakistan, currently studying Computer Science at Sukkur IBA University. I am a AI Agents and React Native Mobile App Developer. Brings expertise in API integration, Redux state management, and performance optimization to deliver responsive and user-focused applications. Adept at collaborating with cross-functional teams to ensure consistent UI/UX and meeting project deadlines. Passionate about continuous learning and contributing innovative solutions to challenging problems.`,
   image: my_image,
   codeImg: codeImg,
   resumeLink:
-    "https://drive.google.com/file/d/1jKR3JisjObsG1RE30uUHtIJZBRX73nYw/view?usp=sharing",
+    "",
 };
 
 export const COLLEGE = {
-  name: "Sukkur IBA University Mirpurkhas Campus",
+  name: "Sukkur IBA University",
   course: "Bachelor Science of Computer Science.",
-  duration: "2021 - Present",
+  duration: "2022 - Present",
   icon: college,
 };
 
 export const SCHOOL = {
-  name: "Government Degree College Diplo",
-  course: "Intermediate, Pre-Engineering.",
-  duration: "2018 - 2020",
+  name: "Paradise Public School Umerkot",
+  course: "Intermediate, Pre-Medical",
+  duration: "2019 - 2021",
   icon: school,
 };
